@@ -1,0 +1,206 @@
+/* RudyQ SEO Fix – Admin styles */
+
+.rudyq-seo-fix-wrap {
+	max-width: 1100px;
+}
+
+.rudyq-seo-fix-wrap h1 {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.rudyq-version {
+	font-size: 13px;
+	font-weight: 500;
+	background: #2271b1;
+	color: #fff;
+	padding: 2px 8px;
+	border-radius: 3px;
+	margin-left: 10px;
+}
+
+.rudyq-tagline {
+	font-size: 14px;
+	color: #555;
+	margin-top: -4px;
+	margin-bottom: 18px;
+}
+
+.rudyq-tabs {
+	margin-bottom: 0;
+}
+
+.rudyq-tab-content {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: none;
+	padding: 20px 24px 30px;
+}
+
+.rudyq-card {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 18px 22px;
+	margin-bottom: 20px;
+}
+
+.rudyq-card h2 {
+	margin-top: 0;
+	font-size: 1.25em;
+}
+
+.rudyq-card h3 {
+	margin-top: 0;
+}
+
+.rudyq-summary-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 12px;
+	margin: 20px 0;
+}
+
+.rudyq-stat {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 14px 10px;
+	text-align: center;
+}
+
+.rudyq-stat .num {
+	display: block;
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: #1d2327;
+}
+
+.rudyq-stat.has-issues .num {
+	color: #d63638;
+}
+
+.rudyq-stat.all-good .num {
+	color: #00a32a;
+}
+
+.rudyq-stat .label {
+	font-size: 12px;
+	color: #646970;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+}
+
+.rudyq-issue-card {
+	margin-top: 16px;
+}
+
+.rudyq-issue-card .count {
+	font-weight: 400;
+	color: #646970;
+	font-size: 0.9em;
+}
+
+.rudyq-badge {
+	display: inline-block;
+	padding: 2px 7px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.rudyq-badge.bad {
+	background: #fcf0f1;
+	color: #d63638;
+}
+
+.rudyq-status {
+	margin-left: 12px;
+	font-style: italic;
+	color: #646970;
+}
+
+.rudyq-fix-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.rudyq-fix-item {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 14px 16px;
+}
+
+.rudyq-fix-item p {
+	margin: 6px 0 10px;
+	color: #646970;
+}
+
+.rudyq-bot-grid {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 12px;
+}
+
+.rudyq-bot-grid form {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 8px 10px;
+	text-align: center;
+	min-width: 140px;
+}
+
+.rudyq-feature-list {
+	columns: 2;
+	column-gap: 30px;
+	margin: 0;
+	padding-left: 20px;
+}
+
+.rudyq-feature-list li {
+	margin-bottom: 6px;
+	break-inside: avoid;
+}
+
+.rudyq-feature-list.pro li {
+	color: #1d2327;
+}
+
+.rudyq-pro-card {
+	background: linear-gradient(135deg, #f0f6fc 0%, #e8f0fe 100%);
+	border-color: #2271b1;
+}
+
+.rudyq-cta {
+	font-size: 15px;
+	margin-top: 16px;
+}
+
+.rudyq-metabox .description {
+	color: #646970;
+	font-size: 12px;
+}
+
+.rudyq-analysis {
+	margin-top: 12px !important;
+}
+
+.rudyq-analysis ul {
+	margin: 6px 0 0 18px;
+}
+
+/* Responsive */
+@media (max-width: 782px) {
+	.rudyq-feature-list {
+		columns: 1;
+	}
+	.rudyq-summary-grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
